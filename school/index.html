@@ -86,14 +86,13 @@
 
   .mid-cta{margin-top:48px;text-align:center}
 
-  .courses{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;max-width:860px;margin:0 auto}
-  .course{background:#fff;border:1px solid var(--hair);border-radius:var(--radius);padding:38px 30px;text-align:center}
-  .course .len{font-family:var(--en);font-size:64px;font-weight:500;line-height:1;color:var(--accent-deep)}
-  .course .len small{font-family:var(--mincho);font-size:20px;color:var(--ink);margin-left:4px;letter-spacing:.08em}
-  .course .meta{font-size:13px;color:var(--ink-faint);margin-top:10px}
-  .course p{font-size:15px;color:var(--ink-soft);margin-top:10px}
-  .price-note{margin-top:26px;text-align:center;font-size:14.5px;color:var(--ink-soft)}
-  @media(max-width:640px){.courses{grid-template-columns:1fr}}
+  .outline{max-width:820px;margin:0 auto;background:#fff;border:1px solid var(--hair);border-radius:var(--radius);padding:14px 44px}
+  .outline>div{display:grid;grid-template-columns:120px 1fr;gap:24px;padding:24px 0;border-bottom:1px solid var(--hair)}
+  .outline>div:last-child{border-bottom:0}
+  .outline dt{font-family:var(--mincho);font-size:16px;letter-spacing:.12em;color:var(--accent-deep);line-height:1.8}
+  .outline dd{margin:0;font-size:17px;font-weight:600;line-height:1.7}
+  .outline small{display:block;font-size:14px;font-weight:400;color:var(--ink-soft);margin-top:2px}
+  @media(max-width:700px){.outline{padding:8px 24px}.outline>div{grid-template-columns:56px 1fr;gap:14px;padding:20px 0}.outline dd{font-size:16px}}
 
   .lp-footer{background:var(--night);color:rgba(255,255,255,.7);padding:44px 0 120px;margin-top:120px;text-align:center;font-size:13px}
   .lp-footer .logo{justify-content:center;margin-bottom:16px}
@@ -151,11 +150,11 @@
           <li>全国どこからでも</li>
         </ul>
         <a class="btn line lg" href="https://lin.ee/XXXXXXX" data-place="lp_hero" data-first-cta><svg><use href="#i-line"/></svg>LINEで無料面談を予約する</a>
-        <p class="cta-note">無料・Zoomで30分ほど・無理な勧誘はしません。<br>面談では、コースの内容と料金もご案内します。</p>
+        <p class="cta-note">無料・Zoomでお話しします。無理な勧誘はしません。<br>面談では、受講の内容と料金もご案内します。</p>
       </div>
       <div class="ph">
         <div class="frame"></div>
-        <img src="../assets/img/learner.jpg" alt="自宅のパソコンでオンラインレッスンを受ける女性のイメージ" width="1000" height="1250">
+        <img src="../assets/img/learner.jpg?v=2" alt="自宅のパソコンでオンラインレッスンを受ける女性のイメージ" width="1000" height="1250">
         <small>※画像はイメージです</small>
       </div>
     </div>
@@ -215,7 +214,7 @@
       <div class="points">
         <div class="point rv"><div class="num">01</div><h3>講師とマンツーマン</h3><p>Zoomで講師と1対1。分からないところはその場で聞けるので、置いていかれることがありません。</p></div>
         <div class="point rv d1"><div class="num">02</div><h3>あなたの仕事が教材</h3><p>決まった教材をなぞるのではなく、あなたの仕事・やりたいことを題材に、すぐ使える形で身につけます。</p></div>
-        <div class="point rv"><div class="num">03</div><h3>現役の講師が担当</h3><p>企業から依頼を受けて、AIを使った動画制作などをいまも手がけている講師が教えます。</p></div>
+        <div class="point rv"><div class="num">03</div><h3>現役の講師が担当</h3><p>企業の業務効率化やAIの導入を、いまも支援している講師が教えます。</p></div>
         <div class="point rv d1"><div class="num">04</div><h3>月2回・60分のペース</h3><p>忙しい方でも続けやすいペース。次の授業までに、学んだことを自分の仕事で試せます。</p></div>
       </div>
       <div class="voice rv"><p>実際に60代から学び始めた受講生が、AIを使って新しい仕事に挑戦しています。遅すぎるということは、ありません。</p></div>
@@ -232,30 +231,32 @@
       <div class="teacher rv">
         <div class="mark"><svg><use href="#i-petal"/></svg></div>
         <div>
-          <h3>現場でAIを使っている講師が、1対1で</h3>
-          <p>企業から依頼を受けて、AIを使った動画制作などをいまも手がけている講師が担当します。教科書どおりの使い方ではなく、仕事の現場で使っているやり方を、あなたの仕事に合わせてお伝えします。講師とは、無料面談のZoomでお顔合わせができます。</p>
-          <ul><li>AIを使った動画制作</li><li>企業の仕事でのAI活用</li><li>個人向けレッスン</li></ul>
+          <h3>企業のAI活用を支援している講師が、1対1で</h3>
+          <p>企業の業務効率化やAIの導入支援を行っている講師が担当します。毎日の作業のどこにAIを使えば楽になるかを見つけ、無理なく続けられる形に整える。企業の現場で行っているその進め方を、あなたの仕事に合わせてお伝えします。講師とは、無料面談のZoomでお顔合わせができます。</p>
+          <ul><li>業務効率化・自動化</li><li>AIの導入支援</li><li>資料・動画などのAI制作</li><li>個人向けレッスン</li></ul>
         </div>
       </div>
       <div class="mid-cta rv">
         <a class="btn line lg" href="https://lin.ee/XXXXXXX" data-place="lp_mid"><svg><use href="#i-line"/></svg>LINEで無料面談を予約する</a>
-        <p class="cta-note">無料・Zoomで30分ほど。面談では、コースの内容と料金もご案内します。</p>
+        <p class="cta-note">無料・Zoomでお話しします。<br>受講の内容と料金もご案内します。</p>
       </div>
     </div>
   </section>
 
-  <!-- コース -->
+  <!-- 受講の概要 -->
   <section class="sec tint">
     <div class="wrap">
       <div class="sec-head center rv">
-        <div class="eyebrow">Course</div>
-        <h2 class="sec-title">コース</h2>
+        <div class="eyebrow">Outline</div>
+        <h2 class="sec-title">受講の概要</h2>
       </div>
-      <div class="courses">
-        <div class="course rv"><div class="len">3<small>か月コース</small></div><div class="meta">月2回・全6回</div><p>集中して、基礎から自分の仕事で使えるところまで</p></div>
-        <div class="course rv d1"><div class="len">6<small>か月コース</small></div><div class="meta">月2回・全12回</div><p>じっくりと、応用まで自分で使いこなせるところまで</p></div>
-      </div>
-      <p class="price-note rv">料金は、無料面談でコースの内容とあわせてご案内します。<br>ご請求いただければ、書面またはメールでもお送りします。</p>
+      <dl class="outline rv">
+        <div><dt>期間</dt><dd>6か月</dd></div>
+        <div><dt>回数</dt><dd>全12回<small>月2回・1回60分</small></dd></div>
+        <div><dt>形式</dt><dd>講師とマンツーマン<small>Zoomを使うので、全国どこからでも受けられます</small></dd></div>
+        <div><dt>内容</dt><dd>あなたの仕事・やりたいことに合わせて決めます<small>基礎から始めて、仕事で使いこなせるところまで</small></dd></div>
+        <div><dt>料金</dt><dd>無料面談でご案内します<small>ご請求いただければ、書面またはメールでもお送りします</small></dd></div>
+      </dl>
     </div>
   </section>
 
@@ -269,7 +270,7 @@
       <div class="flow rv">
         <div class="step"><h3>LINEで友だち追加</h3><p>このページのボタンから、株式会社秋桜の公式LINEを友だち追加してください。</p></div>
         <div class="step"><h3>日時を選ぶ</h3><p>LINEに届く案内から、空いている日時を選ぶだけです。</p></div>
-        <div class="step"><h3>Zoomで無料面談(30分)</h3><p>やりたいことを伺い、AIで何ができるかをその場でお見せします。コースの内容と料金もご案内します。</p></div>
+        <div class="step"><h3>Zoomで無料面談</h3><p>やりたいことを伺い、AIで何ができるかをその場でお見せします。受講の内容と料金もご案内します。</p></div>
         <div class="step"><h3>受講スタート</h3><p>契約書で内容をご確認いただき、ご納得いただけたら始めます。</p></div>
       </div>
     </div>
@@ -285,8 +286,8 @@
       <div class="faq rv">
         <details><summary>パソコンやAIがまったく初めてでも大丈夫ですか？</summary><p>大丈夫です。マンツーマンなので、あなたのレベルに合わせて基本から進めます。年齢や経験は問いません。</p></details>
         <details><summary>パソコンがなくても受けられますか？</summary><p>Zoomはスマホでも参加できますが、AIを操作しながら学ぶため、パソコン(またはタブレット)をおすすめしています。お持ちの機器で始められるかは、無料面談でご相談ください。</p></details>
-        <details><summary>料金はいくらですか？</summary><p>やりたいことや期間によって変わるため、無料面談で内容を伺ったうえでご案内しています。面談だけで終えていただいても大丈夫です。</p></details>
-        <details><summary>無料面談では、何を話しますか？</summary><p>AIでやってみたいことや、お仕事で困っていることを伺います。そのうえで、AIで何ができるかをその場でお見せしながら、合う進め方と、コースの内容・料金をご案内します。</p></details>
+        <details><summary>料金はいくらですか？</summary><p>無料面談で、やりたいことや内容を伺ったうえでご案内しています。面談だけで終えていただいても大丈夫です。</p></details>
+        <details><summary>無料面談では、何を話しますか？</summary><p>AIでやってみたいことや、お仕事で困っていることを伺います。そのうえで、AIで何ができるかをその場でお見せしながら、合う進め方と、受講の内容・料金をご案内します。</p></details>
         <details><summary>無料面談を受けたら、申し込まないといけませんか？</summary><p>いいえ。面談のその場でお申し込みいただく必要はありません。持ち帰って、ゆっくりご検討ください。無理な勧誘はしません。</p></details>
         <details><summary>授業料のほかに、かかる費用はありますか？</summary><p>ChatGPTなどのAIツールは、無料版から始められます。授業料のほかにかかる費用は、無料面談で料金とあわせてご案内します。</p></details>
         <details><summary>Zoomを使ったことがありません。</summary><p>予約が入ったら、LINEで参加のしかたをご案内します。届いたリンクを押すだけで参加できます。</p></details>
@@ -303,7 +304,7 @@
           <h2><span class="nb">まずは無料面談で、</span><br><span class="nb">お話を</span><span class="nb">聞かせてください。</span></h2>
           <p>「何を相談すればいいか分からない」段階でも大丈夫です。LINEから、お気軽にどうぞ。</p>
           <div class="actions"><a class="btn line lg" href="https://lin.ee/XXXXXXX" data-place="lp_final"><svg><use href="#i-line"/></svg>LINEで無料面談を予約する</a></div>
-          <p class="note">無料・Zoomで30分ほど。その場でお申し込みいただく必要はありません。</p>
+          <p class="note">無料・Zoomでお話しします。その場でお申し込みいただく必要はありません。</p>
         </div>
         <div class="qr-card" data-qr="https://lin.ee/XXXXXXX">
           <div class="qr">公式LINEの<br>QRコード</div>

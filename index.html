@@ -107,6 +107,18 @@
   .work h3{font-size:17.5px;margin:14px 0 10px;letter-spacing:.04em;line-height:1.6}
   .work p{font-size:14px;color:var(--ink-soft)}
   @media(max-width:900px){.works{grid-template-columns:1fr}}
+  .exs{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+  .ex{padding:28px 28px 26px}
+  .ex h3{font-size:17.5px;letter-spacing:.04em;margin-bottom:14px}
+  .ex p{font-size:14px;line-height:1.8;display:grid;grid-template-columns:4.2em 1fr;gap:10px}
+  .ex p b{font-size:12px;font-weight:700;border-radius:999px;text-align:center;align-self:start;margin-top:2px;padding:1px 0}
+  .ex .bf{color:var(--ink-faint)}
+  .ex .bf b{background:#F2EFEF;color:var(--ink-soft)}
+  .ex .af{color:var(--ink);font-weight:500;margin-top:10px;padding-top:12px;border-top:1px dashed var(--hair)}
+  .ex .af b{background:var(--wash);color:var(--accent-ink)}
+  .ex-note{margin-top:26px;font-size:14px;color:var(--ink-soft)}
+  @media(max-width:900px){.exs{grid-template-columns:1fr 1fr}}
+  @media(max-width:600px){.exs{grid-template-columns:1fr}}
 
   /* ---------- 選ばれる理由 ---------- */
   .reasons{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
@@ -190,7 +202,7 @@
       <div>
         <div class="eyebrow rv">AI Consulting &amp; Creation</div>
         <h1 class="rv d1"><span class="nb">AIを、</span><span class="nb"><em>使える力</em>に。</span></h1>
-        <p class="lead rv d2">AIの導入支援、ホームページや動画の制作、AI顧問、研修、そしてマンツーマンのAIスクール。「何から始めればいいか分からない」の一歩目から、成果が出るまで伴走します。</p>
+        <p class="lead rv d2">毎日の作業のどこにAIを使えばいいかを見つけ、実際に使いこなせるところまで一緒に進めます。AIの導入支援、ホームページ・動画の制作、AI顧問、研修、マンツーマンのAIスクールまで。</p>
         <div class="cta rv d3">
           <a class="btn line lg" href="https://lin.ee/XXXXXXX" data-place="hero" data-first-cta><svg><use href="#i-line"/></svg>LINEで無料相談</a>
           <a class="btn ghost lg" href="#service">サービスを見る</a>
@@ -270,6 +282,25 @@
     </div>
   </section>
 
+  <!-- AIで変わる仕事の例 -->
+  <section class="sec tint">
+    <div class="wrap">
+      <div class="sec-head rv">
+        <div class="eyebrow">Example</div>
+        <h2 class="sec-title">AIで、仕事はこう変わります</h2>
+        <p class="sec-lead">たとえば、こんな作業です。御社の仕事でどう変わるかは、無料のヒアリングでその場でお見せします。</p>
+      </div>
+      <div class="exs">
+        <div class="ex card rv"><h3>会議の議事録</h3><p class="bf"><b>いま</b>録音を聞き返しながら、手で打ち直す</p><p class="af"><b>AIなら</b>録音を入れるだけで、要点と決まったことまでまとまる</p></div>
+        <div class="ex card rv d1"><h3>見積書・提案書</h3><p class="bf"><b>いま</b>毎回、白紙から書き始める</p><p class="af"><b>AIなら</b>過去の資料をもとに、たたき台がすぐにできる</p></div>
+        <div class="ex card rv d2"><h3>SNS・チラシ</h3><p class="bf"><b>いま</b>文章も画像も、考えるだけで時間がかかる</p><p class="af"><b>AIなら</b>AIが作った下書きを、整えるだけ</p></div>
+        <div class="ex card rv"><h3>お問い合わせへの返信</h3><p class="bf"><b>いま</b>似た質問に、毎回一から返事を書く</p><p class="af"><b>AIなら</b>よくある質問の返信文を、AIが下書きする</p></div>
+        <div class="ex card rv d1"><h3>紹介動画</h3><p class="bf"><b>いま</b>撮影や編集に、手間と費用がかかる</p><p class="af"><b>AIなら</b>写真と原稿から、AIで動画にできる</p></div>
+        <div class="ex card rv d2"><h3>転記・集計</h3><p class="bf"><b>いま</b>表から表へ、手で写して集計する</p><p class="af"><b>AIなら</b>決まった手順は、自動で動く仕組みに</p></div>
+      </div>
+    </div>
+  </section>
+
   <!-- 制作事例 -->
   <section class="sec">
     <div class="wrap">
@@ -295,7 +326,7 @@
       <div class="reasons">
         <div class="reason rv"><div class="num">01</div><h3>説明より先に、実演</h3><p>目の前でやって見せます。「本当に変わる」を体験してから、ご判断ください。</p></div>
         <div class="reason rv d1"><div class="num">02</div><h3>成果から逆算する提案</h3><p>ツールの話ではなく、売上・時間・人手という課題から逆算してご提案します。</p></div>
-        <div class="reason rv d2"><div class="num">03</div><h3>「教えて終わり」にしない</h3><p>導入後・受講後も、相談できる関係を続けます。最後まで伴走するのが秋桜のやり方です。</p></div>
+        <div class="reason rv d2"><div class="num">03</div><h3>「教えて終わり」にしない</h3><p>導入後・受講後も、困ったときにすぐ相談できる関係を続けます。</p></div>
       </div>
     </div>
   </section>
@@ -311,7 +342,7 @@
         <div class="step"><h3>LINEでご相談</h3><p>公式LINEを友だち追加して、メッセージをお送りください。「何を相談すればいいか分からない」段階でも歓迎です。</p></div>
         <div class="step"><h3>ヒアリング</h3><p>現状やお困りごとを伺い、AIで何が変わるかを、その場で実演します。ここまで無料です。</p></div>
         <div class="step"><h3>ご提案</h3><p>御社に合う進め方を設計し、内容と費用をご提案します。</p></div>
-        <div class="step"><h3>導入・伴走</h3><p>ご納得いただいてから開始。成果が出るところまで伴走します。</p></div>
+        <div class="step"><h3>導入・伴走</h3><p>ご納得いただいてから始めます。社内で使えるようになるまでお手伝いします。</p></div>
       </div>
     </div>
   </section>

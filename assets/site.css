@@ -46,7 +46,9 @@ a{color:inherit}
 .sec-head.center .sec-lead{margin-left:auto;margin-right:auto}
 .tint{background:linear-gradient(180deg,var(--wash) 0%,var(--bg) 100%)}
 .cream{background:var(--cream)}
+.tint+.sec:not(.cream):not(.tint){padding-top:48px}
 @media(max-width:760px){.sec{padding:72px 0}.sec-head{margin-bottom:36px}}
+@media(max-width:760px){.tint+.sec:not(.cream):not(.tint){padding-top:32px}}
 
 /* ---------- ボタン ---------- */
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;text-decoration:none;font-weight:700;

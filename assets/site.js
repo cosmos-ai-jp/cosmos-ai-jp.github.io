@@ -60,10 +60,11 @@ if (sticky && firstCta) {
   addEventListener('scroll', onScroll, { passive: true });
 }
 
-// PC用: 公式LINEのQRコード(URLが入るまでは枠だけ表示)
+// PC用: 公式LINEのQRコード(URLが入るまでは出さない)
 document.querySelectorAll('[data-qr]').forEach(card => {
   const url = card.dataset.qr;
-  if (url.includes('XXXX') || !window.QRCode) return;
+  if (url.includes('XXXX')) { card.remove(); return; }
+  if (!window.QRCode) return;
   const box = card.querySelector('.qr');
   box.textContent = '';
   new QRCode(box, { text: url, width: 180, height: 180, colorDark: '#25212C', colorLight: '#ffffff' });
